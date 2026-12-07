@@ -3,6 +3,8 @@
 ## 📌 Project Overview
 This project maps global renewable freshwater resources against sectoral water withdrawals (Agricultural, Industrial, and Municipal) from **2001 to 2023**, with time-series forecasts extending to **2035**. By integrating multi-source environmental datasets into a unified, reproducible Python pipeline, this repository provides clean, analysis-ready data, predictive modeling, and an interactive **Streamlit dashboard** to identify regions heading toward **Critical Water Stress** (UN SDG Indicator 6.4.2).
 
+📄 **Full project report:** [`reports/Project_Report.md`](reports/Project_Report.md) – data, methods, findings, the 2035 forecast and team contributions in one document.
+
 ---
 
 ## 📂 Repository Structure
@@ -16,6 +18,7 @@ data_analysis/
 │   ├── 02_eda_and_maps.ipynb           # Exploratory data analysis & geospatial mapping
 │   └── 03_forecast_water_stress.ipynb  # Back-tested time-series forecast to 2035 & driver regression
 ├── reports/                  # Audit outputs, forecast tables, figures/ (PNG) & maps/ (interactive HTML + PNG)
+│   └── Project_Report.md     # Final project report
 ├── src/
 │   ├── 01_audit_and_profile.py   # Initial schema inspection & data quality profiling
 │   ├── 02_clean_and_merge.py     # Reproducible ETL, entity matching & cleaning pipeline
@@ -138,9 +141,6 @@ Notebook: `notebooks/02_eda_and_maps.ipynb` · Map functions: `src/water_maps.py
 ## 👥 Team Members
 * **Eman Naeem Jamous** – Data Engineering & ETL Pipeline
 * **Mohamed Ghassen Boughalmi** – Exploratory Data Analysis & Geospatial Mapping
-* **Das Himel** – Presentation Design & Storytelling
-* **Kovács Péter** – Repository Architecture, Code Review & Quality Assurance
-* **Khan Afzal Mahmud Nakib** – Time-Series Forecasting, Interactive Streamlit Dashboard, Country Case Studies & Conclusions
-
-*Project completed: 30 November 2026*
-
+* **Péter Kovács** – Project Report ([`reports/Project_Report.md`](reports/Project_Report.md))
+* **Afzal Mahmud Nakib Khan** – Interactive Streamlit Dashboard & Visualisation
+* **Himel Das** – Project Presentation (Slides)
